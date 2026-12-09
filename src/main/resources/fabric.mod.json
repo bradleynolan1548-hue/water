@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "sourcewaterhighlight",
+  "version": "${version}",
+  "name": "Source Water Highlight",
+  "description": "Client-side only. Colors a lone water source block light pink when flowing water is near it, so you can spot placed water while PvPing. All other water stays normal.",
+  "authors": [],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.sourcewaterhighlight.SourceWaterHighlightClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
